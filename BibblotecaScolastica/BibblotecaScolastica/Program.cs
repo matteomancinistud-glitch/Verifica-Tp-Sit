@@ -21,8 +21,10 @@ namespace BibblotecaScolastica
             switch (n) 
             {
                 case 0:
-                    Console.WriteLine("inserisci il nome del libro");
+                    Console.WriteLine("Inserisci il nome del libro");
                     libro.Titolo = Console.ReadLine();
+                    Console.WriteLine("Inserisci il nome dell'autore");
+                    libro.Autore = Console.ReadLine();
                 break;
             }
         }
