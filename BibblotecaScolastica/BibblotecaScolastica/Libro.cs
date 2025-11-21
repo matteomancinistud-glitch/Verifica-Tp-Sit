@@ -25,12 +25,12 @@ namespace BibblotecaScolastica
             NPagine = nPagine;
         }
 
-        public string toString()
+        public string toString()// classe utilizzata per scrivere in maniera più ordinata
         {
             return $"L'autore è : {Autore}, ha scritto il libro intitolato {Titolo} nell'anno {Anno}\nPubblicato da {Editore}, composto da {NPagine} pagine";
         }
 
-        public string readingTime(int nPagine) 
+        public string readingTime(int nPagine) // Fa il calcolo del tempo di lettura
         {
             string readTime = "";
             int pagine = nPagine;
