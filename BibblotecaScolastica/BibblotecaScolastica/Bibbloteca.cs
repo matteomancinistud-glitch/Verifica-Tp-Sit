@@ -17,13 +17,24 @@ namespace BibblotecaScolastica
 
         public Bibbloteca() { }
 
-        public Bibbloteca(string nome, string indirizzo, int orarioAp, int orarioCh, List<String> elncoLibri ) 
+        public Bibbloteca(string nome, string indirizzo, int orarioAp, int orarioCh, List<String> elncoLibri)
         {
-            Indirizzo = indirizzo; 
-            Nome = nome; 
-            OrarioAp = orarioAp; 
-            OrarioCh = orarioCh;  
-            ElencoLibri = elncoLibri; 
+            Indirizzo = indirizzo;
+            Nome = nome;
+            OrarioAp = orarioAp;
+            OrarioCh = orarioCh;
+            ElencoLibri = elncoLibri;
+        }
+
+        public int SalvaLibri() 
+        {
+            
+            int num = 0;
+            foreach (string in ElencoLibri)
+            {
+                num++;
+            }
+            return num;
         }
     }
 }
